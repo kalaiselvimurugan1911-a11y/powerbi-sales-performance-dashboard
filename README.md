@@ -86,28 +86,6 @@ An interactive slicer allows users to select products and examine the correspond
 - Microsoft Power BI Desktop
 - The Excel dataset included in this repository
 
-### Installation and Usage
-
-**Step 1 — Clone the repository**
-
-```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-```
-
-Replace `YOUR-USERNAME` and `YOUR-REPOSITORY` with your actual GitHub details.
-
-**Step 2 — Open the project**
-
-Open `sales.pbix` using Microsoft Power BI Desktop.
-
-**Step 3 — Connect the dataset**
-
-If Power BI requests the source file location, select `Sales_Demo_Dataset.xlsx` and confirm the data source settings.
-
-**Step 4 — Explore the dashboard**
-
-Use the charts and product slicer to explore sales performance by region, product, and month.
-
 ## 💡 Business Value
 
 This dashboard demonstrates how data visualization can help users:
@@ -126,23 +104,8 @@ This dashboard demonstrates how data visualization can help users:
 - Excel data handling
 - Interactive dashboard design
 
-## 🔮 Future Enhancements
 
-- Add additional sales KPIs and performance indicators.
-- Introduce more advanced filtering options.
-- Improve dashboard design and usability.
-- Add further product and time-based comparisons.
-- Include documented business insights and recommendations.
 
-## 👩‍💻 Author
-
-**Kalaiselvi M**
-
-Information Technology Student | Aspiring Data Analyst
-
-**Areas of Interest:** Data Analytics, Power BI, Business Intelligence, and Data Visualization.
-
-- GitHub: https://github.com/kalaiselvi2005975
 
 ## ⭐ Acknowledgements
 
